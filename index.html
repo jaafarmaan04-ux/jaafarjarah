@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TWG | المتجر الرسمي</title>
+    <link rel="stylesheet" href="twg.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>TWG</h1>
+            <p>Toward Glow Skin</p>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#shop">المتجر</a></li>
+                <li><a href="#cart-section">السلة 🛒</a></li>
+                <li><a href="#contact">استشارة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home">
+        <div class="hero-content">
+            <h2>مجموعة سيدة القصر</h2>
+            <p>سر الجمال المستدام يبدأ من هنا. استكشفي تركيبتنا الفريدة لإشراقة لا مثيل لها.</p>
+           <a href="#shop" class="hero-main-btn"> 
+           <button type="button">تسوقي الآن</button></a>
+        </div>
+        <div class="hero-image">
+            <img src="https://i.pinimg.com/736x/bd/94/f7/bd94f71f4bc71492ee70eff56f971056.jpg" alt="TWG Hero">
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="shop">
+        <h2 style="text-align: center; margin-bottom: 30px;">الأكثر مبيعاً</h2>
+        <div class="product-grid">
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/H93653d50aabf4889ae8d283445548114I.jpg" alt="">
+                <h3>غسول الساليساليك أسيد</h3>
+                <p>تنظيف عميق ومعالجة للحبوب.</p>
+                <p><strong>السعر: 8,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('غسول الساليساليك', 8000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/H65da09d93bb24a29a3eea3eabebf3c86P.jpg" alt="">
+                <h3>سيروم الهيالورونيك أسيد</h3>
+                <p>ترطيب فائق ونعومة حريرية للبشرة.</p>
+                <p><strong>السعر: 14,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('سيروم الهيالورونيك', 14000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/Hcf7a208c14ff46cba9da0a7a98d3471cv.jpg" alt="">
+                <h3>واقي شمس TWG</h3>
+                <p>حماية قصوى من أشعة الشمس.</p>
+                <p><strong>السعر: 10,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('واقي شمس TWG', 10000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/H1c7ba91bc1864810967045538680044bA.jpg" alt="">
+                <h3>كريم فيتامين سي للنضارة</h3>
+                <p>إشراقة فورية وتفتيح طبيعي.</p>
+                <p><strong>السعر: 15,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('كريم فيتامين سي', 15000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/Hd081e1273a7f4db18a9b572ccbdddebb1.jpg" alt="">
+                <h3>كريم كبسولات الكولاجين</h3>
+                <p>يعمل على الترطيب ومعالجة التجاعيد.</p>
+                <p><strong>السعر: 14,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('كريم الكولاجين', 14000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/H7065568917c4450a98d116caaffc4a68N.jpg" alt="">
+                <h3>غسول زيت زهرة الكرز</h3>
+                <p>تذيب المكياج والشوائب في ثوانٍ.</p>
+                <p><strong>السعر: 11,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('غسول زهرة الكرز', 11000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/Hd6b378fa410e4f32a5db05b445a35df0V.jpg" alt="">
+                <h3>سيروم مكافحة الحبوب</h3>
+                <p>تنقية المسام واستعادة صفاء البشرة.</p>
+                <p><strong>السعر: 11,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('سيروم الحبوب', 11000)">إضافة إلى السلة</button>
+            </article>
+
+            <article>
+                <img src="https://s.alicdn.com/@sc04/kf/Hc20e588d2d8d411e920747b2aee7c8e8d.jpg" alt="">
+                <h3>سيروم النياسيناميد</h3>
+                <p>إشراقة كريستالية وتوحيد لون البشرة.</p>
+                <p><strong>السعر: 11,000 د.ع</strong></p>
+                <button type="button" onclick="addToCart('سيروم النياسيناميد', 11000)">إضافة إلى السلة</button>
+            </article>
+        </div>
+    </section>
+
+    <section id="cart-section" style="background: var(--pink-light); border-radius: 20px; margin: 20px 5%; padding: 40px 20px;">
+        <h2 style="text-align: center; margin-bottom: 20px;">🛒 سلة المشتريات</h2>
+        <div id="cart-items-list" style="padding: 20px; background: white; border-radius: 15px; max-width: 600px; margin: 0 auto;">
+            <p style="text-align: center; color: #888;">السلة فارغة حالياً</p>
+        </div>
+        <div style="text-align: center; margin-top: 20px;">
+            <h3 id="cart-total-price">المجموع: 0 د.ع</h3><br>
+            <button id="whatsapp-order-btn" style="background: #25d366; display: none; width: 280px;" onclick="sendOrderViaWhatsApp()">إتمام الطلب عبر واتساب</button>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>استشارة طبيبة جلدية مجاناً</h2>
+        <form id="consultationForm">
+            <label for="consultation_name">الاسم الكامل:</label><br>
+            <input type="text" id="consultation_name" placeholder="ادخلي اسمك الكامل" required><br><br>
+            
+            <label for="consultation_email">البريد الإلكتروني:</label><br>
+            <input type="email" id="consultation_email" placeholder="example@mail.com" required><br><br>
+            
+            <label for="consultation_message">رسالتك (وصفي حالة بشرتك):</label><br>
+            <textarea id="consultation_message" rows="4" placeholder="كيف يمكننا مساعدتك؟" required></textarea><br><br>
+            
+            <button type="button" onclick="sendToWhatsApp()">إرسال الاستشارة عبر واتساب</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة لـ TWG SKIN &copy; 2026</p>
+        <p>
+            <a href="https://instagram.com/towardglow_official" target="_blank">انستغرام</a> | 
+            <a href="tel:07722762426">اتصلي بنا</a>
+        </p>
+    </footer>
+
+    <a href="https://wa.me/9647722762426" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+        <span>اطلبي الآن</span>
+    </a>
+
+    <script>
+        // --- 1. نظام الاستشارة ---
+        function sendToWhatsApp() {
+            const name = document.getElementById('consultation_name').value;
+            const email = document.getElementById('consultation_email').value;
+            const message = document.getElementById('consultation_message').value;
+            const phoneNumber = "9647722762426"; 
+
+            if(name && email && message) {
+                const text = `مرحباً، أود الحصول على استشارة طبية:%0A%0A` +
+                             `*الاسم:* ${name}%0A` +
+                             `*الإيميل:* ${email}%0A` +
+                             `*الرسالة:* ${message}`;
+                window.open(`https://wa.me/${phoneNumber}?text=${text}`, '_blank');
+            } else {
+                alert("يرجى ملء جميع الحقول أولاً");
+            }
+        }
+
+        // --- 2. نظام سلة المشتريات ---
+        let cart = [];
+        let totalPrice = 0;
+
+        function addToCart(productName, price) {
+            cart.push({ name: productName, price: price });
+            totalPrice += price;
+            renderCart();
+            alert(`تمت إضافة ${productName} إلى السلة ✅`);
+        }
+
+        function renderCart() {
+            const listElement = document.getElementById('cart-items-list');
+            const totalElement = document.getElementById('cart-total-price');
+            const orderBtn = document.getElementById('whatsapp-order-btn');
+
+            if (cart.length === 0) {
+                listElement.innerHTML = '<p style="text-align: center; color: #888;">السلة فارغة حالياً</p>';
+                orderBtn.style.display = 'none';
+                totalElement.innerText = "المجموع: 0 د.ع";
+            } else {
+                listElement.innerHTML = cart.map((item, index) => `
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding: 10px;">
+                        <span>${item.name}</span>
+                        <span>${item.price.toLocaleString()} د.ع</span>
+                        <button onclick="removeFromCart(${index})" style="background: #ff4d4d; padding: 5px 10px; font-size: 11px; width: auto; border-radius: 5px;">حذف</button>
+                    </div>
+                `).join('');
+                
+                totalElement.innerText = "المجموع الكلي: " + totalPrice.toLocaleString() + " د.ع";
+                orderBtn.style.display = 'inline-block';
+            }
+        }
+
+        function removeFromCart(index) {
+            totalPrice -= cart[index].price;
+            cart.splice(index, 1);
+            renderCart();
+        }
+
+        function sendOrderViaWhatsApp() {
+            const myNumber = "9647722762426";
+            let message = "مرحباً TWG، أود طلب المشتريات التالية:\n\n";
+            
+            cart.forEach((item, index) => {
+                message += `${index + 1}. ${item.name} - ${item.price.toLocaleString()} د.ع\n`;
+            });
+            
+            message += `\n💰 *المجموع النهائي: ${totalPrice.toLocaleString()} د.ع*`;
+            message += `\n\nيرجى تأكيد استلام الطلب وتجهيزه للتوصيل.`;
+
+            const url = "https://wa.me/" + myNumber + "?text=" + encodeURIComponent(message);
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
